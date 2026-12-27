@@ -1,0 +1,50 @@
+STRIKEFORGE - SERVIDOR MULTIPLAYER
+==================================
+
+O que tem aqui:
+- server.js   -> o servidor (lobby, salas, matchmaking, equipes,
+                 movimento/arma/tiro, vida, pontos, reconexao)
+- package.json
+- render.yaml -> configuracao pronta do Render
+
+COMO SUBIR PELO CELULAR (gratis, sem cartao)
+--------------------------------------------
+1. Baixe o ZIP strikeforge-servidor.zip e extraia no celular.
+2. Entre em github.com com sua conta (a que voce ja tem).
+   Toque em + -> New repository.
+   Nome: strikeforge-servidor
+   Deixe Public ou Private, tanto faz. Toque em Create repository.
+3. Na pagina do repositorio novo, toque em
+   "uploading an existing file" (ou Add file -> Upload files).
+   Envie os arquivos de dentro da pasta extraida:
+   server.js, package.json, render.yaml e LEIA-ME.txt
+   (os arquivos soltos, nao o ZIP).
+   Toque em Commit changes.
+4. Entre em render.com e toque em Get Started / Sign Up.
+   Escolha entrar com o GitHub (Sign in with GitHub) e autorize.
+   Nao precisa cartao no plano gratis.
+5. No Render, toque em New -> Web Service.
+   Escolha o repositorio strikeforge-servidor e toque em Connect.
+   Confira: Language Node, Build Command: npm install
+             Start Command: npm start
+   Em Instance Type / Compute, escolha Free.
+   Toque em Deploy Web Service (ou Create Web Service).
+6. Espere ficar verde "Live". Em cima aparece o endereco, tipo:
+   https://strikeforge-servidor.onrender.com
+7. Abra esse endereco no navegador pra conferir:
+   tem que aparecer {"ok":true,"game":"STRIKEFORGE",...}
+
+O QUE MANDAR DE VOLTA
+---------------------
+Manda pra mim so o endereco do servidor, exemplo:
+https://strikeforge-servidor.onrender.com
+Nao manda senha nenhuma. Com o endereco eu ligo o jogo nele.
+
+AVISO DO PLANO GRATIS
+---------------------
+No gratis o servidor dorme depois de 15 minutos sem ninguem.
+O primeiro jogador a entrar espera cerca de 1 minuto ele acordar.
+Depois fica normal. Se um dia quiser ele sempre acordado,
+ai e o plano pago do Render.
+
+Se travar em alguma tela, manda um print da tela que eu te guio.
